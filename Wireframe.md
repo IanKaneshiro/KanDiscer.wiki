@@ -3,6 +3,7 @@
 
 ## /discs
 ![image](https://github.com/IanKaneshiro/KanDiscer/assets/98863169/86400e42-a030-41e1-8f45-8d05ed692e2a)
+
 ## Disc Details Modal
 ![image](https://github.com/IanKaneshiro/KanDiscer/assets/98863169/3336e230-7182-40bb-8ee7-ea8f40cb0ada)
 
