@@ -32,14 +32,14 @@
 * PUT /courses/:courseId
 * DELETE /courses/:courseId
 
-#Baskets
+## Baskets
 * GET /course/:courseId/baskets
 * GET /course/:courseId/baskets/:basketId
 * POST /course/:courseId/baskets/new
 * PUT /course/:courseId/baskets/:basketId
 * DELETE /course/:courseId/baskets/:basketId
 
-CourseImages 
+## CourseImages 
 * GET /course/:courseId/images
 * GET /course/:courseId/images/:imageId
 * POST /course/:courseId/images/new
