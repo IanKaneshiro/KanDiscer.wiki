@@ -1,0 +1,1 @@
+![Capstone (6)](https://github.com/IanKaneshiro/KanDiscer/assets/98863169/bc1b4e58-75b8-4bc8-b397-1a7b2ba2819a)
