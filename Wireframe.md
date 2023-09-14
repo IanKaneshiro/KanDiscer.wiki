@@ -8,9 +8,9 @@
 ![image](https://github.com/IanKaneshiro/KanDiscer/assets/98863169/3336e230-7182-40bb-8ee7-ea8f40cb0ada)
 
 ## /bags
-![image](https://github.com/IanKaneshiro/KanDiscer/assets/98863169/20d229d1-325c-4d3d-9ba3-39a806279414)
-
+![image](https://github.com/IanKaneshiro/KanDiscer/assets/98863169/9a3799b4-740a-468c-b856-dcca5472a9c4)
 ## /dashboard
+
 ![image](https://github.com/IanKaneshiro/KanDiscer/assets/98863169/f47c1662-3905-456b-b550-9c4fe6be238b)
 
 ## /courses
