@@ -21,7 +21,7 @@
 ## BaggedDiscs
 * GET bagged_discs/:discId
 * GET /bags/:bagId/bagged_discs
-* POST /bags/:bagId/bagged_discs/new
+* POST /bags/:bagId/discs/:discId/bagged_disc/new
 * DELETE /bagged_discs/:discId
 * PUT /bagged_discs/:discId
 
