@@ -19,11 +19,11 @@
 * DELETE /bags/:bagId
 
 ## BaggedDiscs
-* GET /bags/:bagId/discs/:discId
-* GET /bags/:bagId/discs
-* POST /bags/:bagId/discs/:discId
-* DELETE /bags/:bagId/discs/:discId
-* PUT /bags/:bagId/discs/:discId
+* GET bagged_discs/:discId
+* GET /bags/:bagId/bagged_discs
+* POST /bags/:bagId/bagged_discs/:discId
+* DELETE /bagged_discs/:discId
+* PUT /bagged_discs/:discId
 
 ## Courses
 * GET /courses
