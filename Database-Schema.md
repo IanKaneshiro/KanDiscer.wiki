@@ -1,1 +1,1 @@
-![Capstone (8)](https://github.com/IanKaneshiro/KanDiscer/assets/98863169/048d925f-aa24-421b-a95e-c85995e634c5)
+![Capstone (9)](https://github.com/IanKaneshiro/KanDiscer/assets/98863169/ec8d02e2-ebca-4a89-8394-faebc645ac09)
