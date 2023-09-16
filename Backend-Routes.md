@@ -36,7 +36,7 @@
 * GET /course/:courseId/baskets
 * GET /baskets/:basketId
 * POST /course/:courseId/baskets/new
-* PUT /course/:courseId/baskets/:basketId
+* PUT /baskets/:basketId
 * DELETE /baskets/:basketId
 
 ## CourseImages 
