@@ -1,6 +1,6 @@
 ## Users
 * GET /users
-* POST /auth/sign
+* POST /auth/signup
 * PUT /users/:userId
 * DELETE /users/:userId
 
