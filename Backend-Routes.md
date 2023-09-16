@@ -34,10 +34,10 @@
 
 ## Baskets
 * GET /course/:courseId/baskets
-* GET /course/:courseId/baskets/:basketId
+* GET /baskets/:basketId
 * POST /course/:courseId/baskets/new
 * PUT /course/:courseId/baskets/:basketId
-* DELETE /course/:courseId/baskets/:basketId
+* DELETE /baskets/:basketId
 
 ## CourseImages 
 * GET /course/:courseId/images
