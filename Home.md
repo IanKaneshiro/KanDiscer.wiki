@@ -5,13 +5,3 @@ KanDiscer is a companion app for disc golfer to be able to help them improve the
 [Live Link](https://kandiscer.onrender.com)
 
 
-
-CRUD: 
-1. Discs
-2. Bags
-4. Courses
-5. Baskets
-
-Technologies:
-- https://matplotlib.org/ 
-- https://www.amcharts.com/
