@@ -39,9 +39,3 @@
 * PUT /baskets/:basketId
 * DELETE /baskets/:basketId
 
-## CourseImages 
-* GET /course/:courseId/images
-* GET /course/:courseId/images/:imageId
-* POST /course/:courseId/images/new
-* PUT /course/:courseId/images/:imageId
-* DELETE /course/:courseId/images/:imageId
