@@ -38,12 +38,3 @@
     * As a registered user who created the course, I want to be able to update, and delete
 * Unregistered User
     * As a unregistered user I want to be able to view courses
-
-## Baskets 
- * Admin 
-    * As a admin I want to be able to create, delete, or update baskets
-* Registered User
-    * As a registered user I want to be able to create baskets
-    * As a registered user who created the basket, I want to be able to update, and delete
-* Unregistered User
-    * As a unregistered user I want to be able to view baskets
