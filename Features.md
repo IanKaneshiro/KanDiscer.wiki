@@ -18,7 +18,3 @@
 * Registered users can create a course pending approval from a admin. 
 * Registered users can edit, and delete their approved courses.
 * All users can view courses.
-
-## Baskets
-* Admins and Registered User can create, edit and delete baskets that are associated to their courses.
-* All users can view baskets
