@@ -1,5 +1,5 @@
 ## Users
-* GET /users
+* GET /users/all
 * POST /auth/signup
 * PUT /users/:userId
 * DELETE /users/:userId
@@ -31,11 +31,4 @@
 * POST /courses/new
 * PUT /courses/:courseId
 * DELETE /courses/:courseId
-
-## Baskets
-* GET /course/:courseId/baskets
-* GET /baskets/:basketId
-* POST /course/:courseId/baskets/new
-* PUT /baskets/:basketId
-* DELETE /baskets/:basketId
 
