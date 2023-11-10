@@ -16,5 +16,5 @@
 ## Courses
 * Admins can create, update, delete any course.
 * Registered users can create a course pending approval from a admin. 
-* Registered users can edit, and delete their approved courses.
+* Registered users can edit their approved courses.
 * All users can view courses.
