@@ -35,6 +35,6 @@
     * As a admin I want to be able to create, delete, or update courses
 * Registered User
     * As a registered user I want to be able to create courses
-    * As a registered user who created the course, I want to be able to update, and delete
+    * As a registered user who created the course, I want to be able to update my course
 * Unregistered User
     * As a unregistered user I want to be able to view courses
